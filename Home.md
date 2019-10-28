@@ -2,4 +2,4 @@ Welcome to the Ethereum Studio Wiki. These pages are primarily intended for thos
 
 Please refer to the sidebar (on the right) for details on Contributing to Code, and Documentation.
 
-If you are looking for more information on using Ethereum Studio, please visit our [Help Center](https://help.superblocks.com) portal, join our Discord [Discord](https://discord.gg/6Cgg2Dw) or follow us on [Twitter](https://twitter.com/getsuperblocks])!
+If you are looking for more information on using Ethereum Studio, please visit our [Help Center](https://help.superblocks.com) portal, join our [Discord](https://discord.gg/6Cgg2Dw) or follow us on [Twitter](https://twitter.com/getsuperblocks])!
