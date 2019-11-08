@@ -10,7 +10,7 @@ If you find your issue already exists, make relevant comments and add your [reac
 
 👎 - downvote
 
-The Ethereum Studio project is distributed across multiple repositories, try to file the issue against the correct repository [Related Projects](https://github.com/SuperblocksHQ/ethereum-studio/wiki/Related-Projects).
+The Ethereum Studio project is distributed across multiple repositories, which some of them are private for now. Until they are open sourced, please fill any new issues you might have with either front-end or server applications in this repository.
 
 If your issue is a question then please ask the question on [Stack Overflow](https://stackoverflow.com/questions/tagged/superblocks) using the tag `superblocks`.
 
